@@ -1,8 +1,17 @@
+import Link from 'next/link'
 import React, { ReactNode } from 'react'
+import Image from "next/image";
 
 const Rootlayout = ({children}:{children:ReactNode}) => {
   return (
-    <div>{children}</div>
+    <div>
+      <nav>
+        <Link href="/" className='flex items-center gap-2'>
+        <Image src="/logo.svg" alt='logo' width={38} height={32}></Image>
+        <h3 className='text-primary-100'>Ayush-View</h3>
+        </Link>
+      </nav>
+      {children}</div>
   )
 }
 
